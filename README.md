@@ -1,6 +1,8 @@
 
 # spIsoNet version 1.1
 
+[![DOI](https://zenodo.org/badge/github/592997364.svg)](https://doi.org/10.5281/zenodo.24698213)
+
 Update on Nov.30 2026
 
 Single Particle spIsoNet (spIsoNet) is designed to correct for the preferred orientation problem in cryoEM by self-supervised deep learning, by recovering missing information from well-sampled orientations in Fourier space. 
